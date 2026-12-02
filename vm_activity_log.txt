@@ -1,0 +1,13 @@
+[2026-12-02 08:59:35] Hostname changed to StrawberryCipher
+[2026-12-02 08:59:52] IP address set to 192.168.1.69
+[2026-12-02 09:01:49] Attack succeeded: Penetration attempt
+[2026-12-02 09:02:04] Attack succeeded: Port scan detected
+[2026-12-02 09:02:14] Attack succeeded: Brute force login attempt
+[2026-12-02 09:02:22] Attack succeeded: Malware upload attempt on FTP
+[2026-12-02 09:02:27] Attack succeeded: DDoS on HTTP service
+[2026-12-02 09:03:52] ssh service stopped
+[2026-12-02 09:05:07] http service stopped
+[2026-12-02 09:05:26] ftp service stopped
+[2026-12-02 09:06:12] Firewall active
+[2026-12-02 09:06:38] http service started
+[2026-12-02 09:07:06] Quiz mode completed with score: 35
