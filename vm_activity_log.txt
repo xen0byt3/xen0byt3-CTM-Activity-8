@@ -1,0 +1,13 @@
+[2026-12-03 23:13:08] Hostname changed to NapBot
+[2026-12-03 23:15:35] IP address set to 192.168.1.1
+[2026-12-03 23:17:44] Attack succeeded: Penetration attempt
+[2026-12-03 23:18:03] Attack succeeded: Port scan detected
+[2026-12-03 23:18:23] Attack succeeded: Brute force login attempt
+[2026-12-03 23:18:37] Attack succeeded: Malware upload attempt on FTP
+[2026-12-03 23:18:55] Attack succeeded: DDoS on HTTP service
+[2026-12-03 23:20:42] ssh service stopped
+[2026-12-03 23:22:35] http service stopped
+[2026-12-03 23:23:17] ftp service stopped
+[2026-12-03 23:24:05] Firewall active
+[2026-12-03 23:24:45] http service started
+[2026-12-03 23:25:20] Quiz mode completed with score: 35
