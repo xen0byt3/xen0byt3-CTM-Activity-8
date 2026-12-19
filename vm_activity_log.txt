@@ -1,0 +1,25 @@
+[2026-12-19 15:43:10] Hostname changed to kalinuxy
+[2026-12-19 15:43:26] IP address set to 172.168.10.1
+[2026-12-19 15:46:22] Firewall inactive
+[2026-12-19 15:46:55] ssh service stopped
+[2026-12-19 15:46:59] http service stopped
+[2026-12-19 15:47:06] http service started
+[2026-12-19 15:47:17] ftp service started
+[2026-12-19 15:48:50] http service stopped
+[2026-12-19 15:48:56] ftp service stopped
+[2026-12-19 15:49:05] Firewall active
+[2026-12-19 15:50:16] Firewall inactive
+[2026-12-19 15:50:24] ftp service started
+[2026-12-19 15:50:26] http service started
+[2026-12-19 15:50:31] ssh service started
+[2026-12-19 15:53:10] Attack succeeded: Penetration attempt
+[2026-12-19 15:53:16] Attack succeeded: Port scan detected
+[2026-12-19 15:53:25] Attack succeeded: Brute force login attempt
+[2026-12-19 15:53:29] Attack succeeded: Malware upload attempt on FTP
+[2026-12-19 15:53:34] Attack succeeded: DDoS on HTTP service
+[2026-12-19 15:54:30] ssh service stopped
+[2026-12-19 15:55:05] http service stopped
+[2026-12-19 15:55:44] ftp service stopped
+[2026-12-19 15:56:00] Firewall active
+[2026-12-19 15:56:15] http service started
+[2026-12-19 15:57:05] Quiz mode completed with score: 35
