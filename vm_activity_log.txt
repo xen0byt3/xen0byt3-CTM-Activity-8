@@ -1,0 +1,14 @@
+[2026-12-22 17:16:06] Hostname changed to C404-sudo
+[2026-12-22 17:16:15] IP address set to 102.168.1.1
+[2026-12-22 17:16:38] Attack succeeded: Penetration attempt
+[2026-12-22 17:16:41] Attack succeeded: Port scan detected
+[2026-12-22 17:16:49] Attack succeeded: Brute force login attempt
+[2026-12-22 17:16:51] Attack succeeded: Malware upload attempt on FTP
+[2026-12-22 17:16:59] Attack succeeded: DDoS on HTTP service
+[2026-12-22 17:17:36] ssh service stopped
+[2026-12-22 17:18:22] http service stopped
+[2026-12-22 17:18:47] ftp service stopped
+[2026-12-22 17:19:01] Firewall inactive
+[2026-12-22 17:19:14] Firewall active
+[2026-12-22 17:19:39] http service started
+[2026-12-22 17:19:43] Quiz mode completed with score: 35
